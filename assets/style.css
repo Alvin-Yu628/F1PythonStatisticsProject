@@ -1,0 +1,69 @@
+html { 
+	scroll-behavior: smooth; /*change how links move across page*/
+}
+
+body { 
+	font-family: "Georgia", serif; /*font style*/
+	line-height: 1.7; /*gap between lines*/
+	max-width: 800px; /*maximum width of element*/
+	margin: 0 auto; /*automatically centre*/
+	padding: 2rem; /*region around element, 'REM' is font size * value*/
+	color: #222; /*color names (red,, blue...),RGBA, hex, HSL*/
+}
+
+h1, h2, h3 {
+  font-family: "Georgia", serif;
+  margin-top: 2.5rem;  /*space above element*/
+  margin-bottom: 1rem; /*space below element*/
+  line-height: 1.3;
+}
+
+h1 {
+  border-bottom: 3px solid #0057b8; /*creates line (border) below element, set type and colour*/
+  padding-bottom: 0.5rem;
+}
+
+.callout {
+  background: #eef6ff; /*background colour of element*/
+  border-left: 4px solid #0057b8;
+  padding: 1rem 1.5rem; 
+  margin: 1.5rem 0; /*margin around X(top and bottom),Y (left and right)*/
+  border-radius: 4px; /*create rounded edge of size 4px*/
+}
+
+
+.columns {
+  display: grid; /*Splt element into a grid: https://www.w3schools.com/css/tryit.asp?filename=trycss_display2*/
+  grid-template-columns: 1fr 2fr; /*fr = fraction (of whole area) 2fr would be DOUBLE width of any 1fr*/
+  gap: 1.5rem; /*gap between rows anc columns*/
+}
+
+@media (max-width: 700px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+a {
+  color: #0057b8;
+  text-decoration: none; /* sets underline, strikethrough etc. (in this case, removing the underline in hyperlinks)*/
+}
+
+a:hover { /*hover is state of element while mouse is hovering over element*/
+  text-decoration: underline; /*put hyperlink back on when link is hoevered over*/
+}
+
+
+img {
+  max-width: 100%; /*% can be used when px not known*/
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /*slight shadow around image*/
+  margin: 1rem 0;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #555;
+  text-align: center;
+  margin-top: 0.5rem;
+}
