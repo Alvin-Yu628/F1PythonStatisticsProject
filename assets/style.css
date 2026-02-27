@@ -31,11 +31,11 @@ h1 {
   border-radius: 4px; /*create rounded edge of size 4px*/
 }
 
-
 .columns {
   display: grid; /*Splt element into a grid: https://www.w3schools.com/css/tryit.asp?filename=trycss_display2*/
   grid-template-columns: 1fr 2fr; /*fr = fraction (of whole area) 2fr would be DOUBLE width of any 1fr*/
   gap: 1.5rem; /*gap between rows anc columns*/
+
 }
 
 @media (max-width: 700px) {
