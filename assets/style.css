@@ -53,6 +53,11 @@ a:hover { /*hover is state of element while mouse is hovering over element*/
   text-decoration: underline; /*put hyperlink back on when link is hoevered over*/
 }
 
+#formula {
+  font-weight: 900; 
+  text-align: center; 
+  font-size: large;
+}
 
 img {
   max-width: 100%; /*% can be used when px not known*/
@@ -66,4 +71,22 @@ figcaption {
   color: #555;
   text-align: center;
   margin-top: 0.5rem;
+}
+
+.table-container {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 80%;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid black;
+  text-align: left;
+  padding: 5px;
 }

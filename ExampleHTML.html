@@ -14,55 +14,145 @@
 		</header>
 
 		<h2>Summary</h2>
-		The F1 midfield team principals face a key decision: How can we estimate midfield manufacturer points by analysing the Formula 1’s 2025 season data?<small>[8]</small> Using 2025 season driver track data, the report identifies Alex Albon as an optimal choice for the team. Delivering 3.04 points per race on average , three DNFs throughout the entire season due to mechanical failures<small>[1]</small>, 60.9% outperformed the percentage against his teammate, Carlos Sainz, in total points scored<small>[2]</small>.
+		The F1 midfield team principals face a key decision: How can we estimate midfield manufacturer points by analysing the Formula 1’s 2025 season data?<small>[2]</small> Using 2025 season driver track data, the report identifies Alex Albon as an optimal choice for the team. Delivering 3.04 points per race on average , three DNFs throughout the entire season due to mechanical failures<small>[1]</small>, 60.9% outperformed the percentage against his teammate, Carlos Sainz, in total points scored<small>[2]</small>.
+		<div class="callout"> 
+		<strong>Definition:</strong> Midfield, Mid-ranking refers to team rankings between 5th position to 9 position. </div>
 		<h2>Introduction</h2>
-
 		<p>
 		 <!-- <p style="color: red;"> -->
-			With the 2026 season arriving, the mid-ranking F1 team principals must choose drivers who can potentially bring the team maximum points with a machinery that has to be built from the ground up. This analysis uses the points, race results, DNF rate, and teammate outperformance. Both represent the driver’s scoring consistency, reliability, and pure skill. Analysis will be presented in charts computed using Python libraries. These metrics demonstrate drivers’ effectiveness in operating mid-tier cars, with evidence to support decision-making for recruiting drivers. This report answers: “How can we estimate midfield constructors' points by analysing the Formula 1’s 2025 season data?” 
+			With the 2026 season arriving, the mid-ranking F1 team principals must choose drivers who can potentially bring the team maximum points with a machinery that has to be built from the ground up. This analysis uses the points, race results, DNF rate, and teammate outperformance. Both represent the driver’s scoring consistency, reliability, and pure skill. Analysis will be presented in charts computed using Python libraries<small>[5]</small>. These metrics demonstrate drivers’ effectiveness in operating mid-tier cars, with evidence to support decision-making for recruiting drivers. This report answers: “How can we estimate midfield constructors' points by analysing the Formula 1’s 2025 season data?” 
 			<br>
-			
-		<!-- <div class="callout"> 
-		<strong>Concept:</strong> Use callout boxes like this to highlight definitions, important findings, or key arguments. </div> -->
 		<h2> 2025 Season Overview </h2>
+		<p>
+			The 2025 season was one of the most competitive for mid-tier team principals as midfield team faces very tight competition in points and race pace. Nevertheless, a major regulatory change in 2026 means teams will have to balance both the current season and early vehicle development of the 2026 vehicles. Making teams fight intensively for points and stabilizing for both current and next year’s car development.
+		</p>
+		<div><img src="assets\2025 Season Gap.png" alt="Stats"></div>
+		<figcaption>Figure 2.1: 2025 Season Points Gap</figcaption>
+		<br>
+		<br>
+		<div class="table-container">
+			<table>
+			<tr>
+				<th>Teams</th>
+				<th>Points</th>
+			</tr>
+			<tr>
+				<td>Williams</td>
+				<td>137</td>
+			</tr>
+			<tr>
+				<td>RB F1 Team</td>
+				<td>92</td>
+			</tr>
+			<tr>
+				<td>Aston Martin</td>
+				<td>89</td>
+			</tr>
+			<tr>
+				<td>Haas F1 Team</td>
+				<td>79</td>
+			</tr>
+			<tr>
+				<td>Sauber</td>
+				<td>70</td>
+			</tr>
+			<tr>
+				<td>Alpine</td>
+				<td>22</td>
+			</tr>
+		</table>
+		</div>
+		<figcaption>Figure 2.2: 2025 Season Points</figcaption>
+		<br>
 		
-		<h2> Migirating to 2026 regulations </h2>
+		<p>From Figure 2.1, the graph underlines the points gaps between teams. Looking at the points for midfield teams, Williams leads the midfield pack at 5th place with 137 points, RB F1 team with 92 points, Aston Martin with 89 points, and Haas at 79 points. With the Alpine F1 team struggling at last with 22 points, it was considerably hard to gain on the midfield teams<small>[5]</small>, due to early halt development to focus all resources on 2026’s racecraft. Furthermore, this highlights the team's strong competitiveness towards the end of the 2025 season, with improvements throughout the season and the impressive high-level skills delivered by the drivers.</p>
+
+		<h2> 2025 Driver Performance Analysis </h2>
+
+		<p>
+At the start of the season, the first race was held in Australia, Alex Albon from Williams Racing qualified in sixth and finished in fifth place. However, his teammate qualified tenth but did not finish after crashing on the last turn of the circuit. The data soon reveals a torque kick during an upshift while in safety car mode<small>[10]</small>, indicating a mechanical failure from the manufacturer. In the second race in Shanghai, China, Alex Albon clearly outperformed his teammate in qualifying sessions, as Sainz stated he struggled with laptime progression<small>[8]</small>. Hence, he qualified in 15th place and finished the race in tenth place, claiming he had issues with gear shifting while fighting with the team on the radio. Furthermore, during the third race in Japan, Alex Albon qualified in 9th position and finished in the same position to the end of the race. After three races, Williams has 19 points. The team is 4 points compared to Haas F1 Team, which has 15 points<small>[9]</small> 			<div><img src="assets\Figure_1.png" alt="Stats"></div>
+		<figcaption>Figure 3.1: 2025 Season Points Gap After 3 races (Japanese Grand Prix)</figcaption>
+		<br>
+		<p>
+			As for DNFs (Did not finish), Alex Albon has been disqualified 4 times in total throughout the season. In the Spanish Grand Prix, he was disqualified due to damage from a collision with Liam Lawson. William’s racecraft is named FW47. The damage was located on the car’s front wing. Later on, Alex did not complete the race due to engine misfiring, a severe mechanical issue to which a race that he could no longer continue. On top of that, Alex was disqualified from the Austrian Grand Prix after his car had suffered from mechanical issues on lap 16 alongside his teammate, who had the same issue with the racecraft, causing a double DNF for the team with no points gained. During the Las Vegas Grand Prix, Alex was forced to retire due to an overheating power unit. Later, it was suspected that small debris was blocking the radiator intake, causing the power unit to overheat and leading to his retirement in the middle of the race.</p>
+		<br>
+		<p>
+			Although the 2025 season was considerably difficult for both Alex Albon and Carlos Sainz, Alex has remained competitive for the entire season with multiple racecraft faults and relatively fewer collision incidents compared to his teammate. However, Carlos managed to deliver better performance in the second half of the season. For example, in the Azerbaijan Grand Prix, he achieved third in the race,  while Alex took 13th place after the race. In the Qatar Grand Prix, Carlos finished third in the race, while his teammate completed the race in 11th place. Overall, the team struggled to score points early in the season. Increasing risks for Williams to maintain the constructors' rankings.		</p>
+		<div><img src="assets\CanadaAustria.png" alt="Stats"></div>
+		<figcaption>Figure 3.1: 2025 Season Points Gap After Austrian Grand Prix</figcaption>
+
+		<h2> Migrating to 2026 regulations </h2>
 		<div class="columns">
-		  <div>This is a 2025 and 2026 car comparison in the picture. As this is the closest and latest visual that was found. The car on top is the 
+		  <div> 
+			<p> In addition to the latest regulations for 2026, the FIA has been focusing on sustainability and has contributed to achieving Net Zero, the goal of emitting as little carbon dioxide as possible and reducing the carbon footprint. Thus, the required weight for the 2026 specification is 768kg<small>[6]</small>, 30kg lighter than the 2025 specification. As for aerodynamics, the previous specifications require the 2025 racecraft to be more aerodynamic; however, they also stated that the car should have less drag. As for the power units, to meet Net Zero requirements, power has been split 50:50 between the power unit and the battery. The Internal combustion engine has been limited to 550kW to 440kW. While the electric surge increases from 120kW to 350kW. </p>
 		 </div>
 			<div style="padding-left:1em;">
 				<img src="assets/comparison.jpg" alt="Picture of comparisons between 2025 and 2026 cars.">
-				<figcaption>Figure 1: Comparisons between 2025 and 2026 cars. <br> Source: P.Filisetti x The Race[1]</figcaption>
+				<figcaption>Figure 4.1: Comparisons between 2025 and 2026 cars. <br> Source: P.Filisetti x The Race<small>[4]</small></figcaption>
 			</div>
 		</div>
 
-		<p>
-			Vivamus ac purus posuere, blandit erat quis, dignissim dui. Duis nunc arcu, rutrum vitae lectus aliquam, fringilla aliquet nulla. Donec eleifend venenatis risus, non varius turpis fermentum eu. Nulla at facilisis eros, quis rhoncus est.
-		</p>
-		
-		<div><img src="assets\Figure_1.png" alt="Stats"></div>
-		<figcaption>Figure 2: 100 20-sided dice rolls</figcaption>
-		
-		<h3> Example h3 </h3>
+		<p>However, as the testing season has started at the Bahrain Circuit, there has been a small gap in lap times between the 2025 and 2026 seasons, as the newer racecraft has shown its disadvantage during the first testing season in 2026<small>[13]</small>. Many drivers have found it difficult to adapt to the FIA’s latest regulations. There were many factors, including the car’s battery, which is known to be a challenge for every driver on the grid to face, as it depletes rapidly during the long straight sections of the track, making long-distance battles for drivers a hassle. Nonetheless, the new regulations have impacted both Williams drivers, which shows the possible threats to the development issues of the Williams Racing team. Alex Albon stated that although the 2026 cars do not not represent the actual race conditions<small>[7]</small>, implying that the current racecraft still has potential to compete with other midfield teams.</p>
+		<div><img src="assets\Figure_1a.png" alt="Stats"></div>
+		<figcaption>Figure 4.2: Every drivers race pace from Emilia Romagna, Imola track, displayed in a scatterplot</figcaption>
 
-		<p>
+		<h2> 2026 season prediction methodology </h2>
+		<p>Using data gathered from the 2025 season and the 2026 testing season in the latest racecraft with the new regulations, it can be determined whether Alex Albon could possibly deliver in the 2026 season. Using the driver’s DNF rates and the total races hosted in the current season, and the outperform rate to determine the possible performance delivered by Alex Albon. It is known that Alex has chosen to stay in Williams for the 2026 season. Below is a formula for the probability that Alex will outperform the entire grid of drivers.</p>
+		<br>
+
+		<hr>
+
+		<br>
+		<p id="formula">PPR = Total points scored in the 2025 / nR</p>
+		<br>
+		<p id="formula">Expected 2026 season Constructor Points = PPR (Points per Race) * nR * (1-DNFR)</p>
+		<br>
+		<p>Based on the formula given above, it uses 2025 race data and probability to determine the expected constructors' points for 2026, including drivers' points gained and DNF rates. to demonstrate the possible constructors' points that the team could achieve in 2026[11]. Additionally, Points per Race (PPR) is determined by dividing the total points scored in the 2025 season by the number of races, as mentioned above. On top of that, points per race multiplied by the number of races (nR), and the percentage rate of the driver completing the race with no DNFs (DNFR, Do Not Finish Rate)<small>[12]</small>.</p>
+		<p>Furthermore, Alex Albon’s 2025 season race pace was gathered from the Kaggle dataset to analyse driver pace. Each driver's lap times are plotted in the scatterplot to display Alex Albon’s dominance. Other drivers’ lap-by-lap results are included in the analysis for an accurate comparison. The average race pace could be found using mean, median, and mode. The standard deviation would be the extent to which Alex’s race pace varies throughout the race, measured in lap times. The cumulative interval is the elapsed time between the specific distance markers. Therefore, a scatterplot is suitable for this analysis.</p>
+		
+		<div><img src="assets\CodeSnippet1.png" alt="Stats"></div>
+		<figcaption>Figure 5.1: Analysing the data statistics in code snippet for scatterplot</figcaption>
+		<br>
+		<p>In addition, the code snippet below shows the team's overall standings before and after the Austrian Grand Prix, demonstrating the consequences of both drivers retiring. Hence, it shows that the risk increases when competing against rival teams with neck-and-neck point totals, leading to unexpected outcomes for both the drivers and the team.</p>
+	
+		<div><img src="assets\CodeSnippet2.png" alt="Stats"></div>
+		<figcaption>Figure 5.2: Bar chart of the points loss for Williams after both drivers collided in a race</figcaption>
+		<br>
+		
+		<p>The code snippet below generates a graph for Figure 3.1, which displays the constructor standings after a race ends. The race ID for the Japanese Grand Prix is 1147 in the Kaggle database <small>[15]</small>. Then, each team is displayed on the x-axis, with points plotted on the y-axis.  </p>
+		
+		<div><img src="assets\CodeSnippet3.png" alt="Stats"></div>
+		<figcaption>Figure 5.3: Code Snippet fetches the bar chart for constructor standings after a specific race in Figure 3.1</figcaption>
+		<br>
+		
+		<h2> Conclusion </h2>
+		<p>In conclusion, based on the 2025 race pace and the results performed by Alex Albon. He is shown to be strong in competition with the midfield teams, remaining highly competitive despite the new regulations for the 2026 season. The research illustrates that using the Pandas and Numpy packages demonstrates how Python-based metrics can support more direct and objective methods for driver recruitment. This method of decision-making can support refining and optimizing the team's operational costs and race pace result analysis. Nevertheless, the evidence supports the conclusion that Alex Albon should be signed as a driver for the midfield teams.</p>
+		<br>
+
+
+		<h2>References</h2> 
+		
+		<p> [1] WONG, Shermaine. 2025. '2025 F1 Mid-Season review: Alex Albon - Motorsport | Pit Debrief'. www.pitdebrief.com [online]. Available at: https://www.pitdebrief.com/post/2025-f1-mid-season-review-alex-albon/ [Accessed 23 February 2026]. </p>
+		<p> [2] TROTMAN, JAMES. 2026. 'F1 Race Traces — 2025 🏁'. Kaggle [online]. Available at: https://www.kaggle.com/code/jtrotman/f1-race-traces-2025 [Accessed 24 February 2026]. </p>
+		<p> [3] VALENTINE, Henry. 2025. 'F1 2025: Every team's head-to-head race record in vital season statistic'. www.planetf1.com [online]. Available at: https://www.planetf1.com/news/f1-2025-race-head-to-head-team-mates [Accessed 23 February 2026].</p>
+		<p> [4]	FILISETTI, Paolo. 2026. The-race.com [online]. Available at: https://www.the-race.com/content/images/size/w1000/2026/01/TR-02-25-COMPARISON-F1-2022-F1-2026-SIDE.jpg [accessed 9 Mar 2026]. </p>
+		<p> [5] MCKINNEY, Wes. 2022. <i>'Python for Data Analysis: Data Wrangling With Pandas, NumPy, and Jupyter'</i>. Sebastopol: O'REILLY.</p>
+		<p> [6] BARRETTO, Lawrence. ‘FIA Unveils Formula 1 Regulations for 2026 and Beyond’. 2026. Formula1.com [online]. Available at: https://www.formula1.com/en/latest/article/fia-unveils-formula-1-regulations-for-2026-and-beyond-featuring-more-agile.75qJiYOHXgeJqsVQtDr2UB [Accessed 25 Feb 2026].</p>
+		<p> [7] BENSON, Andrew. 2026. ‘F1 Pre-Season Testing: Who Are Winners and Losers?’ BBC Sport [online]. Available at: https://www.bbc.co.uk/sport/formula1/articles/c77e1djpg3mo [Accessed 25 Feb 2026]. </p>
+		<p> [8] SUTTILL, Josh. 2025. ‘Winners and Losers from F1’S 2025 Chinese Grand Prix’. The Race [online]. Available at: https://www.the-race.com/formula-1/chinese-grand-prix-winners-losers-f1-2025/ [accessed 1 Mar 2026].</p>
+		<p> [9] COLLANTINE, Keith. 2025. ‘2025 Japanese Grand Prix Race Result and Championship Points’. RaceFans [online]. Available at: https://www.racefans.net/2025/04/06/2025-japanese-grand-prix-race-result-and-championship-points/ [accessed 1 Mar 2026].</p>
+		<p> [10] ‘Carlos Sainz Retires from the Australian GP - Carlos Sainz’. 2025. Carlossainz.es [online]. Available at: https://carlossainz.es/en/carlos-sainz-race-australian-gp-f1-2025.html. [accessed 1 Mar 2026]. </p>
+		<p>	[11] R. Rana, D. Pandey, S. Mishra, N. Nehra, D. Deshwal and P. Sangwan, "Predicting Standings in F1 Sports Driver's Championship using Lasso Penalised Regression," 2021 International Conference on Industrial Electronics Research and Applications (ICIERA), New Delhi, India, 2021, pp. 1-5, doi: 10.1109/ICIERA53202.2021.9726535. keywords: {Industrial electronics;Forestry;Predictive models;Data models;Automobiles;Task analysis;Machinery;Formula 1;SVM;Linear Regression;Machine Learning;Random Forest;Web-App;Node.js}. [accessed 6 Mar 2026]</p>
+		<p> [12] E. El Haber, E. Sawaya, M. Attieh, A. Tannous, W. Ghazaly and M. Owayjan, "Formula 1 Race Winner Prediction Using Random Forest and SHAP Analysis," 2025 International Conference on Control, Automation, and Instrumentation (IC2AI), Beirut, Lebanon, 2025, pp. 1270-1274, doi: 10.1109/IC2AI62984.2025.10932140. keywords: {Measurement;Analytical models;Explainable AI;Instruments;Decision making;Predictive models;Prediction algorithms;Random forests;Vehicles;Sports;Formula 1;Random Forest;SHAP;machine learning;race prediction;sports analytics;predictive modeling;driver performance;race conditions;data-driven decision-making}. [accessed 6 Mar 2026]</p>		
+		<p> [13] RADOVANOVIC, Uros. 2026. ‘F1 2026 vs 2025: Bahrain Lap-Time Data Delivers Rule Change Verdict’. PlanetF1 [online]. Available at: https://www.planetf1.com/features/f1-2026-2025-lap-times-compared-bahrain-testing [accessed 6 Mar 2026].</p>
+
+		<!-- <p>
 			<a href="http://google.com"> Example web link. </a>
 			<br>
 			<a href="assets/Crate.jpg"> Example local directory link. </a>
 			<br>
 			<a href="#title"> Example in-page link. </a>
 			<br>
-		</p>
-		
-		<h2>References</h2> 
-		
-		<p> [1] WONG, Shermaine. 2025. '2025 F1 Mid-Season review: Alex Albon - Motorsport | Pit Debrief'. www.pitdebrief.com [online]. Available at: https://www.pitdebrief.com/post/2025-f1-mid-season-review-alex-albon/#:~:text=Albon%20has%20suffered%20from%20three,and%20deliver%20weekend%20after%20weekend [Accessed 23 February 2026]. </p>
-		<p> [2] TROTMAN, JAMES. 2026. 'F1 Race Traces — 2025 🏁'. Kaggle [online]. Available at: https://www.kaggle.com/code/jtrotman/f1-race-traces-2025 [Accessed 24 February 2026]. </p>
-		<p> [3] VALENTINE, Henry. 2025. 'F1 2025: Every team's head-to-head race record in vital season statistic'. www.planetf1.com [online]. Available at: https://www.planetf1.com/news/f1-2025-race-head-to-head-team-mates#:~:text=F1%202025%20head%2Dto%2Dhead%20race%20record:%20Williams,finished%20the%20Austrian%20Grand%20Prix [Accessed 23 February 2026].</p>
-		<p> [4] Sky Sports F1, 'EXTENDED HIGHLIGHTS! Lando Norris claims victory in chaotic wet conditions | Australian Grand Prix', YouTube, Accessed: Feb. 23, 2026. [Online]. Available: https://www.youtube.com/watch?v=T8RIMYfwtOE</p>
-		<p> [5]	@lukemotorsport, ‘Top Down Side-By-Side Comparison’, The Race. Accessed: Feb. 21, 2026. [Online]. Available: https://www.the-race.com/content/images/size/w1600/2024/06/top-down-side-by-side-comparison-1.jpg </p>
-		<p> [6] MCKINNEY, Wes. 2022. <i>'Python for Data Analysis: Data Wrangling With Pandas, NumPy, and Jupyter'</i>. Sebastopol: O'REILLY.</p>
-		<p> [7] BARRETTO, Lawrence. ‘FIA Unveils Formula 1 Regulations for 2026 and Beyond’. 2026. Formula1.com [online]. Available at: https://www.formula1.com/en/latest/article/fia-unveils-formula-1-regulations-for-2026-and-beyond-featuring-more-agile.75qJiYOHXgeJqsVQtDr2UB [Accessed 25 Feb 2026].</p>
-		<p> [8] BENSON, Andrew. 2026. ‘F1 Pre-Season Testing: Who Are Winners and Losers?’ BBC Sport [online]. Available at: https://www.bbc.co.uk/sport/formula1/articles/c77e1djpg3mo [Accessed 25 Feb 2026]. </p>
+		</p> -->
 	</body>
 </html>
