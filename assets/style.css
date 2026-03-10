@@ -5,7 +5,7 @@ html {
 body { 
 	font-family: "Georgia", serif; /*font style*/
 	line-height: 1.7; /*gap between lines*/
-	max-width: 800px; /*maximum width of element*/
+	max-width: 700px; /*maximum width of element*/
 	margin: 0 auto; /*automatically centre*/
 	padding: 2rem; /*region around element, 'REM' is font size * value*/
 	color: #222; /*color names (red,, blue...),RGBA, hex, HSL*/
@@ -38,12 +38,6 @@ h1 {
 
 }
 
-@media (max-width: 700px) {
-  .columns {
-    grid-template-columns: 1fr;
-  }
-}
-
 a {
   color: #0057b8;
   text-decoration: none; /* sets underline, strikethrough etc. (in this case, removing the underline in hyperlinks)*/
@@ -51,6 +45,36 @@ a {
 
 a:hover { /*hover is state of element while mouse is hovering over element*/
   text-decoration: underline; /*put hyperlink back on when link is hoevered over*/
+}
+
+.toc {
+  display: block;
+  position: fixed;
+  top: 2rem;
+  left: .5rem;
+  width: 15%;
+  float: left;
+}
+
+.toc ol {
+  display: block;
+}
+
+.toc h3 {
+  position: relative;
+  font-size: 1.6vw;
+}
+
+.toc li {
+  display: list-item;
+  position:static;
+  font-size: 1em;
+  margin: 0.2rem 1rem;
+  width: 100%;
+}
+
+.toc li a:hover {
+  text-decoration: none;
 }
 
 #formula {
@@ -85,8 +109,35 @@ table {
   width: 100%;
 }
 
+small {
+  font-weight: 900;
+}
+
+.nostylecite {
+  color: #222;
+  text-decoration: underline;
+}
+
 td, th {
   border: 1px solid black;
   text-align: left;
   padding: 5px;
+}
+
+@media (max-width: 700px) {
+  .columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1220px) {
+  .toc h3 {
+    font-size: 9px;
+  }
+
+  .toc li {
+    font-size: 12px;
+    overflow-x: none;
+    width: 3vw;
+  }  
 }
