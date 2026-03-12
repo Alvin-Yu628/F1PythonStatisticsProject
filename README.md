@@ -1,9 +1,9 @@
 # Estimating Mid-Field Manufacturer Points in 2025 Formula One Data Analysis Potential
 
 
-## License is within the Github Repository named "LICENSE".
+### NOTE: Reference source [2] or 'F1 Race Traces - 2025' made by James Trotman uses materials from the Wikipedia article "2025 Formula One World Championship", which is released under the [Creative Commons Attribution-Share-Alike License 3.0](https://creativecommons.org/licenses/by-sa/3.0/), and [Ergast F1 API (deprecated)](https://github.com/jcnewell/ergast-f1-api?tab=readme-ov-file) which uses [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). The Kaggle dataset notebook also uses [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). See datapage for terms. Code from the python folder ("python/") is MIT-licensed seperatedly. See LICENSE.
 
-### NOTE: Reference source [2] or 'F1 Race Traces - 2025' made by James Trotman uses materials from the Wikipedia article "2025 Formula One World Championship", which is released under the [Creative Commons Attribution-Share-Alike License 3.0](https://creativecommons.org/licenses/by-sa/3.0/), and Ergast F1 API which uses [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). The Kaggle dataset notebook also uses [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). See datapage for terms. Code from the python folder ("python") is MIT-licensed seperatedly.
+## The project in this repository has followed Formula 1 [Legal Notices](https://www.formula1.com/en/information/legal-notices.7egvZU48hzrypubGBNcQKt).
 
 References:
 [1] WONG, Shermaine. 2025. '2025 F1 Mid-Season review: Alex Albon - Motorsport | Pit Debrief'. www.pitdebrief.com [online]. Available at: https://www.pitdebrief.com/post/2025-f1-mid-season-review-alex-albon/ [Accessed 23 February 2026].
